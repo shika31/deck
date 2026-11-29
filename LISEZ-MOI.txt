@@ -1,0 +1,35 @@
+DECK AGRÉG — APPLICATION (PWA) POUR ANDROID
+===========================================
+
+Contenu du dossier : index.html, manifest.webmanifest, sw.js, icons/
+Une PWA doit être servie en HTTPS : il faut donc la mettre en ligne une fois
+(gratuit), puis l'installer depuis Chrome. Ensuite elle fonctionne HORS LIGNE.
+
+1) METTRE EN LIGNE (au choix, depuis un ordinateur)
+   - GitHub Pages : créer un dépôt public, y déposer TOUT le contenu du dossier
+     (index.html à la racine), puis Settings > Pages > Branch: main / root.
+     L'adresse sera https://TON-PSEUDO.github.io/NOM-DU-DEPOT/
+   - Netlify Drop (app.netlify.com/drop) : glisser-déposer le dossier.
+   - Cloudflare Pages : même principe (upload direct du dossier).
+
+2) INSTALLER SUR ANDROID
+   - Ouvrir l'adresse dans Chrome.
+   - Menu ⋮ > « Installer l'application » (ou « Ajouter à l'écran d'accueil »).
+   - Lancer une fois l'app EN LIGNE pour qu'elle se mette en cache ; ensuite
+     elle marche sans connexion.
+
+3) PROGRESSION
+   - Enregistrée automatiquement sur le téléphone (stockage local de l'app).
+   - Après avoir retourné une carte : « À revoir » ou « Je savais ».
+     3 réussites d'affilée = carte maîtrisée ; un échec remet la carte à zéro.
+   - Modes : Toutes / Non maîtrisées / À revoir / Nouvelles.
+   - 💾 Sauvegarder : télécharge un fichier JSON (à faire régulièrement).
+     📂 Restaurer : réimporte ce fichier (fusion, garde le plus récent).
+     Sert aussi à transférer la progression vers un autre appareil.
+   - Désinstaller l'app ou effacer les données de Chrome efface la progression :
+     pense à sauvegarder avant.
+
+4) MODIFIER LES CARTES PLUS TARD
+   Remplacer index.html par la nouvelle version et le remettre en ligne.
+   L'app se met à jour au lancement suivant. Une carte dont le texte change
+   est considérée comme nouvelle (sa progression repart de zéro).
